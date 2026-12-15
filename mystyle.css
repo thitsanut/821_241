@@ -1,0 +1,11 @@
+
+body {
+    background-color: #f32ed2;
+}
+h1 {
+    color: red;
+    margin-left: 20px;
+}
+p {font-family: verdana;
+    font-size: 20px;
+}
