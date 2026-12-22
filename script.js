@@ -21,7 +21,7 @@ let grade1 = calculateGrade(60);
 console.log(grade1);
 
 let score = [10, 20, 30];
-for (let index = 0; index < score.length; index++) {
+for (let i = 0; i < score.length; i++) {
     console.log('score', score[index]);
 }
 
